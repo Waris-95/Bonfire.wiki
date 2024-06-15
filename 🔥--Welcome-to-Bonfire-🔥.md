@@ -12,4 +12,4 @@ Embark on a journey through our meticulously designed API routes, serving JSON d
 
 ---
 
-🌟 **Check out the inspiration behind Bonfire at (https://discord.com).**
+🌟 **Check out the inspiration behind Bonfire at https://discord.com**
