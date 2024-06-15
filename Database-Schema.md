@@ -1,3 +1,5 @@
+![](https://i.imgur.com/dRqUynN.png)
+
 # Users
 
 | Column Name | Data Type | Details |
